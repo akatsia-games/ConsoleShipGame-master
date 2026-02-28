@@ -1,10 +1,10 @@
-#include"./Headers/GUI/Screen.hpp"
-#include"./Headers/Handlers.hpp"
-#include"./Headers/GameWrapper.hpp"
+#include"./Declarations/GUI/Screen.hpp"
+#include"./Declarations/Handlers.hpp"
+#include"./Declarations/GameWrapper.hpp"
 #include<iostream>
-#include"./Headers/GameItems/BasicEntityTypes.hpp"
-#include"./Headers/GameItems/Entity.hpp"
-#include"Headers/GameItems/System.hpp"
+#include"./Declarations/GameItems/BasicEntityTypes.hpp"
+#include"./Declarations/GameItems/Entity.hpp"
+#include"Declarations/GameItems/System.hpp"
 
 using namespace std;
 int main(){
